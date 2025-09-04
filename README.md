@@ -1,4 +1,4 @@
 # loreal-datathon jupyter notebook
-Problem Statement: Comment Sense
-Language: Python
-Libraries: notebook
+Problem Statement: Comment Sense  
+Language: Python  
+Libraries: notebook  
